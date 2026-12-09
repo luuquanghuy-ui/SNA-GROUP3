@@ -1,0 +1,23 @@
+{
+  "status": "PASS_EXECUTED_CONFIGS_WITH_EXPLICIT_SKIPS",
+  "edge_nesting_checks": {
+    "S02_subset_B2": true,
+    "B2_subset_S01": true,
+    "S03_subset_B2": true,
+    "B2_subset_S04": true
+  },
+  "config_status": {
+    "B3": "BLOCKED_MISSING_RETRAINED_E1",
+    "B1": "HISTORICAL_ONLY_NOT_RERUN",
+    "B2": "PASS",
+    "S01": "PASS",
+    "S02": "PASS",
+    "S03": "PASS",
+    "S04": "PASS",
+    "R0": "PASS"
+  },
+  "no_neighbor_or_lambda": true,
+  "label_usage": "post-hoc metrics only",
+  "B1_note": "historical full unfiltered case optional; different backend cannot isolate missing effect",
+  "B3_note": "requires genuine distinct E1 retrained checkpoint, never fallback"
+}

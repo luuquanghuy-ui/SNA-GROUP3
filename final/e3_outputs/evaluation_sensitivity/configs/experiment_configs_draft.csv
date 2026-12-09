@@ -1,0 +1,8 @@
+config,checkpoint,filter_valid_tweet,top_k,threshold,leiden_resolution,leiden_seed,leiden_iterations,status
+B1,original,False,5,0.9,1.0,42,-1,proposed_pending_pipeline_agreement
+B2,original,True,5,0.9,1.0,42,-1,proposed_pending_pipeline_agreement
+B3,retrained,True,5,0.9,1.0,42,-1,proposed_pending_pipeline_agreement
+S01,original,True,5,0.85,1.0,42,-1,proposed_pending_pipeline_agreement
+S02,original,True,5,0.95,1.0,42,-1,proposed_pending_pipeline_agreement
+S03,original,True,3,0.9,1.0,42,-1,proposed_pending_pipeline_agreement
+S04,original,True,10,0.9,1.0,42,-1,proposed_pending_pipeline_agreement

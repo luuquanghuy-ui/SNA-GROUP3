@@ -1,0 +1,22 @@
+{
+  "metadata_rows": 224685,
+  "embedding_shape": [
+    224685,
+    384
+  ],
+  "representation_shape": [
+    224685,
+    128
+  ],
+  "e2_hashes_match": true,
+  "eligible": 46824,
+  "missing": 177861,
+  "eligible_bad": 1726,
+  "missing_with_nonzero_representation": 177861,
+  "missing_representation_max_abs_difference": 0.0,
+  "representation_sha256": "00088328eccc90d69963f27399093d798f00d59334d547a38bca133f9d171a34",
+  "original_checkpoint_sha256": "219c21ca894c6ea4bcd8a4ac009f0383880892aa0df665795e0ef8f880ce7394",
+  "checkpoint_matches_e2_config": true,
+  "representation_checkpoint_link_verified": false,
+  "note": "Representation row order and checkpoint provenance require re-extraction or a trusted matching manifest. Shape alone is not proof."
+}

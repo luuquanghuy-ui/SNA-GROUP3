@@ -1,0 +1,2 @@
+reference,other,status,active_common,active_union,active_only_ref,active_only_other,active_jaccard,ari_active_common,ari_all_singletons,ari_eligible_singletons
+B2,R0,PASS,15509.0,34071.0,18365.0,197.0,0.455196501423498,0.43841900150878316,0.08378171748599793,0.08141547759282669

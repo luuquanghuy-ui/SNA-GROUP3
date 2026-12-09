@@ -1,0 +1,8 @@
+config,path,status,sha256,nodes,active,isolated,active_missing,communities,error
+B1,runs\B1\community_assignments.csv,PENDING_ASSIGNMENT,,,,,,,
+B2,runs\B2\community_assignments.csv,PENDING_ASSIGNMENT,,,,,,,
+B3,runs\B3\community_assignments.csv,PENDING_ASSIGNMENT,,,,,,,
+S01,runs\S01\community_assignments.csv,PENDING_ASSIGNMENT,,,,,,,
+S02,runs\S02\community_assignments.csv,PENDING_ASSIGNMENT,,,,,,,
+S03,runs\S03\community_assignments.csv,PENDING_ASSIGNMENT,,,,,,,
+S04,runs\S04\community_assignments.csv,PENDING_ASSIGNMENT,,,,,,,
