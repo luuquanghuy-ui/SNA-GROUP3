@@ -1,0 +1,16 @@
+{
+  "status": "PASS_HISTORICAL_STRUCTURE",
+  "synthetic_tests_passed": true,
+  "graph_sha256": "b624f8bbac056e17d350720d08ac00ad1bc7d689acac95d59ad7b172dfb06f6e",
+  "assignments_sha256": "7b04d3d67fac7a432d015b9028e2f2448ced91fa86ea4f5c8b4ea5fd64620a2a",
+  "metadata_sha256": "9b3d4e18d7887d6a8a86af40c589338abeeaeea18eea7dd2b3c77090929c069d",
+  "phase1_representation_checkpoint_link_verified": false,
+  "weighted_modularity_matches_old": false,
+  "unweighted_modularity_matches_old": true,
+  "limitations": [
+    "No new graph or Leiden run",
+    "No B2/B3/S01-S04 edge+assignment audit yet",
+    "No ARI yet",
+    "Raw cosine/top-k cannot be inferred from normalized GraphML weights"
+  ]
+}

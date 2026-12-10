@@ -1,0 +1,14 @@
+metric,historical_value,recomputed,match,kind
+nodes,224685.0,224685.0,True,structure_or_label
+edges,995347.0,995347.0,True,structure_or_label
+active,211733.0,211733.0,True,structure_or_label
+isolated,12952.0,12952.0,True,structure_or_label
+communities,2084.0,2084.0,True,structure_or_label
+lcc,177861.0,177861.0,True,structure_or_label
+largest_community,177522.0,177522.0,True,structure_or_label
+bad_active,1502.0,1502.0,True,structure_or_label
+isolate_rate,0.057645147651156,0.05764514765115606,True,structure_or_label
+density,3.943286034965379e-05,3.943286034965379e-05,True,structure_or_label
+bad_coverage_all,0.804930332261522,0.804930332261522,True,structure_or_label
+modularity_weighted,0.1976269593815173,0.18746847376802211,False,modularity_diagnostic
+modularity_unweighted,0.1976269593815173,0.1976269593815042,True,modularity_diagnostic

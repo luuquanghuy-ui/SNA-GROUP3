@@ -1,0 +1,24 @@
+{
+  "status": "PASS_MODULE_AWAITING_ASSIGNMENTS",
+  "synthetic_tests_passed": true,
+  "metadata_sha256": "9b3d4e18d7887d6a8a86af40c589338abeeaeea18eea7dd2b3c77090929c069d",
+  "historical_b1": {
+    "status": "PASS_HISTORICAL_ASSIGNMENT_ONLY",
+    "sha256": "7b04d3d67fac7a432d015b9028e2f2448ced91fa86ea4f5c8b4ea5fd64620a2a",
+    "nodes": 224685,
+    "active": 211733,
+    "isolated": 12952,
+    "active_eligible": 33872,
+    "active_missing": 177861,
+    "communities": 2084
+  },
+  "valid_new_assignments": [],
+  "computed_pairs": 0,
+  "pending_pairs": 6,
+  "limitations": [
+    "No graph construction or Leiden rerun in Phase 3",
+    "Official comparisons require graph and config validation",
+    "No historical/new mixed comparisons",
+    "ARI common active requires at least two shared active nodes"
+  ]
+}

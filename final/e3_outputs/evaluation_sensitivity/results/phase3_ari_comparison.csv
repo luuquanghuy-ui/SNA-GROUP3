@@ -1,0 +1,7 @@
+config_a,config_b,purpose,status,missing_configs,nodes,active_a,active_b,common_active,union_active,only_active_a,only_active_b,both_isolated,active_jaccard,common_active_fraction_a,common_active_fraction_b,common_active_eligible,common_active_missing,communities_a_on_common,communities_b_on_common,ari_common_active,common_partition_degenerate,ari_all_singletons
+B1,B2,missing_tweet,PENDING_ASSIGNMENTS,"B1,B2",,,,,,,,,,,,,,,,,,
+B2,B3,checkpoint,PENDING_ASSIGNMENTS,"B2,B3",,,,,,,,,,,,,,,,,,
+B2,S01,threshold_lower,PENDING_ASSIGNMENTS,"B2,S01",,,,,,,,,,,,,,,,,,
+B2,S02,threshold_higher,PENDING_ASSIGNMENTS,"B2,S02",,,,,,,,,,,,,,,,,,
+B2,S03,topk_lower,PENDING_ASSIGNMENTS,"B2,S03",,,,,,,,,,,,,,,,,,
+B2,S04,topk_higher,PENDING_ASSIGNMENTS,"B2,S04",,,,,,,,,,,,,,,,,,

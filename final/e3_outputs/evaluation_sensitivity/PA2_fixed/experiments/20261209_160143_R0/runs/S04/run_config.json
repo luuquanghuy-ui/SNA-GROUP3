@@ -1,0 +1,25 @@
+{
+  "config": "S04",
+  "checkpoint_kind": "original",
+  "checkpoint_sha256": "219c21ca894c6ea4bcd8a4ac009f0383880892aa0df665795e0ef8f880ce7394",
+  "representation": "E1 tweet_branch 128d",
+  "filter_missing_before_search": true,
+  "node_universe": 224685,
+  "top_k": 10,
+  "threshold": 0.9,
+  "ranked_max_k": 10,
+  "tie_boundary_rows_top10": 2502,
+  "tie_policy": "torch.topk fixed backend, shared top10; ties within returned candidates sorted by row index",
+  "device": "cpu",
+  "weight": "raw cosine, max undirected union",
+  "leiden_resolution": 1.0,
+  "leiden_seed": 42,
+  "leiden_iterations": -1,
+  "input_hashes": {
+    "honduras_account_metadata.csv": "9b3d4e18d7887d6a8a86af40c589338abeeaeea18eea7dd2b3c77090929c069d",
+    "honduras_tweet_embeddings.npy": "b39f025f0ec06f43149be043cafc0dade0a27aea1bb6440129427036931bc542",
+    "honduras_labels.npy": "00b50086dc42438ccefce15114d1d6294b5a38a89b87b221a0cf8a8e3d6be4fd",
+    "best_model.pt": "219c21ca894c6ea4bcd8a4ac009f0383880892aa0df665795e0ef8f880ce7394"
+  },
+  "graph_fusion": false
+}
